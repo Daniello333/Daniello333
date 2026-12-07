@@ -2,7 +2,7 @@
 
 **Python · Streamlit · scikit-learn · AnnData · pytest**
 
-[Source code](https://github.com/Daniello333/cellscope-ml) · [Installation and usage](https://github.com/Daniello333/cellscope-ml#quick-start--windows--powershell) · [GitHub Actions](https://github.com/Daniello333/cellscope-ml/actions)
+[Source code](https://github.com/Daniello333/cellscope-ml) · [Installation and usage](https://github.com/Daniello333/cellscope-ml#run-locally) · [GitHub Actions](https://github.com/Daniello333/cellscope-ml/actions)
 
 CellScope ML is a local application for supervised annotation of known cell types in scRNA-seq datasets. It brings training, evaluation and prediction into a single Python package, command-line interface and Streamlit app.
 
