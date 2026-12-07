@@ -1,26 +1,27 @@
-# CellScope ML v1.0 — Single-cell RNA-seq annotation studio
+# CellScope ML — single-cell RNA-seq annotation
 
-**Python · scikit-learn · Streamlit · pandas · AnnData · pytest**
+**Python · Streamlit · scikit-learn · AnnData · pytest**
 
-CellScope ML is a research-oriented, locally run application for supervised annotation of **known** scRNA-seq cell types. I developed the project to explore reproducible classification, donor-aware evaluation, dataset shift, and limitations of confidence-based prediction.
+[Source code](https://github.com/Daniello333/cellscope-ml) · [Installation and usage](https://github.com/Daniello333/cellscope-ml#quick-start--windows--powershell) · [GitHub Actions](https://github.com/Daniello333/cellscope-ml/actions)
 
-## Engineering highlights
+CellScope ML is a local application for supervised annotation of known cell types in scRNA-seq datasets. It brings training, evaluation and prediction into a single Python package, command-line interface and Streamlit app.
 
-- Local Streamlit interface, command-line workflow and Python package.
-- Accepts CSV / H5AD expression matrices with validated normalization assumptions.
-- Training-only gene selection, standardization and logistic-regression baseline.
-- Donor-disjoint holdout when donor metadata exists; cell-based fallback explicitly flagged.
-- Exports inspectable JSON model parameters rather than loading untrusted pickle models in the application.
-- Automated Python tests and a cross-platform GitHub Actions workflow in the source distribution.
+## Implementation
 
-## Reported evaluation
+- CSV and H5AD input with explicit normalization requirements.
+- ANOVA-based gene selection and feature scaling fitted on training data only.
+- Logistic-regression baseline with donor-disjoint holdout when donor IDs are available.
+- Exportable JSON models, prediction probabilities and downloadable reports.
+- Automated tests across Windows and Ubuntu with Python 3.11 and 3.12.
 
-The bundled Kang 2018 reference-model validation file records **macro F1 = 0.9947** and **accuracy = 0.995** on a single donor-disjoint holdout (600 cells / 2 donors), using four predefined immune-cell classes. This is an internal evaluation on one annotated dataset, **not** independent biological or clinical validation. Synthetic demo metrics are not used as scientific performance claims.
+## Evaluation
 
-Research extensions examined interferon-marker ablations, donor/condition shift and exploratory open-set uncertainty. The app's `uncertain` label is only a heuristic confidence flag and **cannot identify previously unseen cell types reliably**.
+The bundled Kang 2018 reference model covers four predefined immune-cell classes. In one donor-disjoint holdout of 600 cells from two donors, the recorded results were **accuracy 0.995** and **macro F1 0.9947**. The final exported model was subsequently refitted on the complete training set.
 
-## Portfolio/reproducibility status
+These metrics describe an internal split within a single annotated dataset. They do not establish accuracy on unrelated cohorts, platforms or unseen cell types. Synthetic examples are used to exercise the software, not to measure biological performance.
 
-The complete code, Python tests, synthetic examples and validation JSON were inspected from the submitted **CellScope ML v1.0** source archive. A clean, small repository-ready export has been prepared, excluding `.venv`, caches and large private data. The [full curated CellScope ML v1.0 application, Python package, CLI, Streamlit studio, automated tests and selected demonstration outputs](https://github.com/Daniello333/cellscope-ml) were published on 19 November 2026. The repository excludes the development virtual environment and large raw datasets. The cross-platform full-suite workflow is configured; its latest completion status should be checked in GitHub Actions.
+## Research extensions
 
-**Author:** Daniel Drabik
+Earlier modules investigate donor and condition shift, interferon-marker ablation, and approaches to open-set detection. The interactive app deliberately uses a simpler confidence-based `uncertain` flag; it is not a validated unknown-cell classifier.
+
+The repository contains the Python source, UI, tests, sample inputs and selected evaluation outputs. The original large datasets are not included.
