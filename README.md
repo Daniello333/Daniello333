@@ -1,45 +1,29 @@
 # Daniel Drabik
 
-**Bioinformatics | Computational Biology | Machine Learning & Data Analysis**
+**Bioinformatics · Scientific Python · Machine Learning · Computational Proteomics**
 
-I am a bioinformatics graduate of **Jagiellonian University** with hands-on experience in proteomics, molecular simulations, transcriptomics, and computational workflows. I enjoy turning biological questions into reproducible analyses and well-documented software.
+I work with biological data and computational methods, from mass-spectrometry analysis to single-cell RNA-seq. My background combines bioinformatics research, Python and R programming, and experience with data processing and workflow automation.
 
-I am interested in **bioinformatics, scientific software, data analysis, and entry-level machine learning / data science** opportunities.
+## Selected projects
 
-## Selected repositories
-
-| Project | What it demonstrates | Main tools |
+| Project | Focus | Stack |
 | --- | --- | --- |
-| [CellScope ML v1.0 — scRNA-seq annotation](https://github.com/Daniello333/cellscope-ml) | Donor-aware supervised cell-type annotation, full local Streamlit application, Python source package, reproducible evaluation and test suite published | Python, scikit-learn, Streamlit, pytest |
-| [Targeted proteomics PRM planning (MSc research)](https://github.com/Daniello333/prm-targeted-proteomics) | Five-stage R research pipeline now published, integrating DIA-NN evidence, peptide selection, retention-window crowding and iRT transfer; original input data excluded | R, LC-MS/MS, DIA-NN, data analysis |
-| [Molecular dynamics of n-alkanes (BSc research)](https://github.com/Daniello333/BSc-Daniel-Drabik-2024) | Comparing OPLS/AA and CHARMM36 force fields using simulation-derived density, vaporization enthalpy, and translational diffusion | GROMACS, Python, molecular dynamics |
-| [RNA-seq analysis workflow](https://github.com/Daniello333/POWB) | A Nextflow-based educational workflow covering read trimming, QC, alignment, quantification and downstream analysis | Nextflow, STAR, FastQC, featureCounts, DESeq2 |
-| [Bioinformatics coding projects](https://github.com/Daniello333/BioinformaticsProject) | Self-contained exercises in sequence analysis, variants, differential expression, phylogenetics and predictive modeling, with demos and tests | Python, pandas, scikit-learn, pytest |
+| **[CellScope ML](https://github.com/Daniello333/cellscope-ml)** | Single-cell RNA-seq annotation, donor-aware model evaluation and a local analysis app | Python, scikit-learn, Streamlit, pytest |
+| **[PRM Targeted Proteomics](https://github.com/Daniello333/prm-targeted-proteomics)** | Five-stage workflow for selecting peptides and precursor candidates from DIA evidence | R, DIA-NN, LC–MS/MS, iRT |
+| **[RNA-seq Nextflow workflow](https://github.com/Daniello333/POWB)** | Read processing, alignment, quantification and differential expression | Nextflow, STAR, DESeq2 |
+| **[Molecular dynamics of n-alkanes](https://github.com/Daniello333/BSc-Daniel-Drabik-2024)** | Force-field comparison using simulated density, vaporization enthalpy and diffusion | GROMACS, Python |
+| **[Bioinformatics algorithms](https://github.com/Daniello333/BioinformaticsProject)** | Small projects in sequence analysis, variant processing, phylogenetics and ML | Python, pandas, scikit-learn |
 
-## Research experience
+## Research
 
-**MSc thesis — Planning targeted proteomics experiments (PRM) in R**
+**MSc — Targeted proteomics experiment planning.** I developed an R workflow for selecting peptide candidates for parallel reaction monitoring (PRM), incorporating DIA-NN identification evidence, fragment-ion quality, chromatographic crowding and iRT-based retention-time transfer. The [project repository](https://github.com/Daniello333/prm-targeted-proteomics) contains the five analysis scripts, selected results and input requirements. [Research summary](projects/prm-proteomics.md).
 
-Designed a computational workflow for selecting peptide precursors for parallel reaction monitoring (PRM) based on proteomics identification evidence, sequence constraints, precursor properties and chromatographic retention times. The research involved DIA-NN outputs, LC-MS/MS concepts, peptide filtering, iRT calibration and analysis of acquisition-window crowding.
+**BSc — Molecular simulations of liquid n-alkanes.** I used GROMACS to compare force-field parameterizations and calculate thermodynamic and kinetic properties of n-octane, n-dodecane and n-pentadecane. [Project repository](https://github.com/Daniello333/BSc-Daniel-Drabik-2024).
 
-Selected results and the pipeline structure are described in the [PRM research case study](projects/prm-proteomics.md). Representative [R methods and checks](https://github.com/Daniello333/prm-targeted-proteomics) are now available publicly. The complete five-stage R source is prepared locally but has not yet been published.
+## Tools
 
-**BSc thesis — Molecular simulations of n-octane, n-dodecane and n-pentadecane**
+**Programming:** Python, R, SQL · **Data and ML:** pandas, NumPy, scikit-learn, Jupyter · **Bioinformatics:** LC–MS/MS proteomics, RNA-seq, GROMACS · **Workflows:** Nextflow, Git, Linux, pytest
 
-Used GROMACS simulations to investigate thermodynamic and kinetic properties and compare force-field behavior against reference data. [Explore the project](https://github.com/Daniello333/BSc-Daniel-Drabik-2024).
+I am interested in roles involving bioinformatics, scientific software development and data analysis. Based in Kraków, Poland; open to relocation.
 
-## Technical toolkit
-
-- **Programming & data:** Python, R, SQL, pandas, NumPy, data visualization
-- **ML & statistics:** scikit-learn, supervised learning, model evaluation, reproducible experiments
-- **Bioinformatics:** proteomics / LC-MS/MS, RNA-seq, sequence analysis, molecular dynamics
-- **Pipelines & engineering:** Nextflow, Git, GitHub, pytest, Jupyter, Linux environments
-- **Past industry exposure:** SQL-based analysis, workflow automation, Grafana and n8n
-
-## What I value in research software
-
-Reproducible experiments, leakage-aware evaluation, interpretable results, clear documentation and honest discussion of methodological limitations.
-
----
-
-**Portfolio:** [github.com/Daniello333](https://github.com/Daniello333) · **Location:** Kraków, Poland · **Open to relocation**
+**[CellScope ML technical overview](projects/cellscope-ml.md)** · **[PRM research summary](projects/prm-proteomics.md)**
