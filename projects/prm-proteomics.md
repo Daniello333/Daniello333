@@ -1,33 +1,33 @@
-# Targeted proteomics PRM planning — MSc research
+# PRM target-list planning from DIA proteomics
 
-**R · DIA-NN · LC–MS/MS · peptide selection · iRT calibration**
+**MSc research · R · LC–MS/MS · DIA-NN · iRT**
 
-My master's research developed an R workflow to design candidate precursor lists for parallel reaction monitoring (PRM) from a **741-protein human panel**. It combines in-silico protein digestion, peptide uniqueness and sequence constraints, experimental DIA evidence, fragment-quality ranking, retention-window crowding and cross-gradient retention-time transfer.
+[Source code](https://github.com/Daniello333/prm-targeted-proteomics) · [Results and figures](https://github.com/Daniello333/prm-targeted-proteomics#selected-results)
 
-## Five-stage pipeline
+This project addresses peptide and precursor selection for parallel reaction monitoring (PRM). The analysis covered a panel of **741 human proteins** and combined sequence-based filters with experimental evidence from DIA-NN.
 
-1. Reference FASTA preparation, Trypsin / Lys-C comparison and unique-peptide selection.
-2. DIA-NN experimental evidence integration, PEP-based filters and fragment scoring.
-3. Top 2 / Top 3 peptide–precursor list generation.
-4. Chromatographic crowding analysis and controlled peptide substitutions.
-5. iRT calibration and expanded 30-minute lists using qualifying 60-minute evidence.
+## Analysis workflow
 
-## Results from exported analysis tables
+1. Prepare the reference FASTA, compare trypsin/Lys-C digestion settings and identify protein-specific peptides.
+2. Integrate DIA identification evidence, peptide quality criteria and fragment-ion scores.
+3. Assemble baseline Top 2 and Top 3 peptide–precursor lists.
+4. Assess chromatographic crowding and propose substitutions within a protein.
+5. Transfer retention times between 60- and 30-minute gradients using iRT and extend the candidate lists.
 
-| Measure | Baseline | Extended |
+## Results
+
+| Metric | Baseline | Extended |
 | --- | ---: | ---: |
-| Proteins with selected candidates | 596 | 609 |
+| Proteins covered | 596 | 609 |
 | Top 2 peptides | 1,087 | 1,129 |
 | Top 3 peptides | 1,493 | 1,563 |
 
-- **13 additional proteins** received candidate coverage in the extended lists.
-- **32 peptides** in the extended Top 3 list used predicted 30-minute RT because they were observed only in 60-minute data.
-- Within-panel retention-time transfer validation (4,033 common peptides): **MAE 0.333 min**, **RMSE 0.424 min**, **95th-percentile absolute error 0.894 min**, **R² 0.997**.
+The extended lists add candidate coverage for **13 proteins**. Among the extended Top 3 peptides, **32** used predicted 30-minute retention times because they had been observed only in 60-minute data.
 
-The outputs are *candidate lists for instrument-method preparation*, not experimentally validated scheduled-PRM assays. Skyline review and experimental validation remain necessary.
+Within-data retention-time transfer on 4,033 shared peptides yielded **MAE 0.333 min**, **RMSE 0.424 min**, **95th-percentile absolute error 0.894 min** and **R² 0.997**.
 
-## Portfolio/reproducibility status
+## Reproducibility and scope
 
-I inspected the five R scripts and selected exported tables and figures. A curated repository-ready archive has been prepared with five scripts, minimal result summaries, images and input requirements. Large DIA-NN source reports and laboratory data were deliberately excluded. The [complete curated five-stage R script collection, input documentation, selected summary tables and figures](https://github.com/Daniello333/prm-targeted-proteomics) was published on 19 November 2026. The raw DIA-NN reports and source FASTA/panel data are not included, so full reproduction still requires obtaining those inputs and confirming permission to use them. The repository's automated R checks cover selected helper methods, not end-to-end execution of the entire research workflow.
+The repository includes all five R analysis scripts, selected summary tables, figures and expected input filenames. Reproducing the full pipeline requires the corresponding FASTA, target-panel spreadsheet and four DIA-NN Parquet reports, which are not distributed.
 
-**Author:** Daniel Drabik · Jagiellonian University
+The resulting lists are candidates for method development, rather than experimentally validated scheduled-PRM assays. Instrument review and validation in Skyline remain necessary.
