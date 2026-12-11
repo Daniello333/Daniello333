@@ -2,7 +2,7 @@
 
 **MSc research · R · LC–MS/MS · DIA-NN · iRT**
 
-[Source code](https://github.com/Daniello333/prm-targeted-proteomics) · [Results and figures](https://github.com/Daniello333/prm-targeted-proteomics#selected-results)
+[Source code](https://github.com/Daniello333/prm-targeted-proteomics) · [Results and figures](https://github.com/Daniello333/prm-targeted-proteomics#results)
 
 This project addresses peptide and precursor selection for parallel reaction monitoring (PRM). The analysis covered a panel of **741 human proteins** and combined sequence-based filters with experimental evidence from DIA-NN.
 
