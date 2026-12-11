@@ -1,29 +1,16 @@
 # Daniel Drabik
 
-**Bioinformatics · Scientific Python · Machine Learning · Computational Proteomics**
-
-I work with biological data and computational methods, from mass-spectrometry analysis to single-cell RNA-seq. My background combines bioinformatics research, Python and R programming, and experience with data processing and workflow automation.
+I’m a bioinformatics graduate based in Kraków. My MSc research focused on planning targeted proteomics experiments. I also work with single-cell RNA-seq and build analysis workflows in R and Python.
 
 ## Selected projects
 
-| Project | Focus | Stack |
-| --- | --- | --- |
-| **[CellScope ML](https://github.com/Daniello333/cellscope-ml)** | Single-cell RNA-seq annotation, donor-aware model evaluation and a local analysis app | Python, scikit-learn, Streamlit, pytest |
-| **[PRM Targeted Proteomics](https://github.com/Daniello333/prm-targeted-proteomics)** | Five-stage workflow for selecting peptides and precursor candidates from DIA evidence | R, DIA-NN, LC–MS/MS, iRT |
-| **[RNA-seq Nextflow workflow](https://github.com/Daniello333/POWB)** | Read processing, alignment, quantification and differential expression | Nextflow, STAR, DESeq2 |
-| **[Molecular dynamics of n-alkanes](https://github.com/Daniello333/BSc-Daniel-Drabik-2024)** | Force-field comparison using simulated density, vaporization enthalpy and diffusion | GROMACS, Python |
-| **[Bioinformatics algorithms](https://github.com/Daniello333/BioinformaticsProject)** | Small projects in sequence analysis, variant processing, phylogenetics and ML | Python, pandas, scikit-learn |
+- [PRM Targeted Proteomics](https://github.com/Daniello333/prm-targeted-proteomics): R workflow for selecting PRM peptide candidates from DIA-NN data. Combining evidence from two gradient lengths increased candidate coverage from 596 to 609 proteins.
+- [CellScope ML](https://github.com/Daniello333/cellscope-ml): Python tool for annotating known cell types in single-cell RNA-seq data. Training and evaluation use separate donors when donor IDs are available.
+- [Molecular dynamics of liquid n-alkanes](https://github.com/Daniello333/BSc-Daniel-Drabik-2024): GROMACS study comparing predicted density, vaporization enthalpy and diffusion across force fields.
 
-## Research
+## Coursework and smaller projects
 
-**MSc — Targeted proteomics experiment planning.** I developed an R workflow for selecting peptide candidates for parallel reaction monitoring (PRM), incorporating DIA-NN identification evidence, fragment-ion quality, chromatographic crowding and iRT-based retention-time transfer. The [project repository](https://github.com/Daniello333/prm-targeted-proteomics) contains the five analysis scripts, selected results and input requirements. [Research summary](projects/prm-proteomics.md).
+- [RNA-seq workflow](https://github.com/Daniello333/POWB): educational Nextflow fork using STAR, featureCounts and DESeq2.
+- [Bioinformatics in Python](https://github.com/Daniello333/BioinformaticsProject): five small projects in sequence analysis, variant processing, expression analysis, phylogenetics and ML.
 
-**BSc — Molecular simulations of liquid n-alkanes.** I used GROMACS to compare force-field parameterizations and calculate thermodynamic and kinetic properties of n-octane, n-dodecane and n-pentadecane. [Project repository](https://github.com/Daniello333/BSc-Daniel-Drabik-2024).
-
-## Tools
-
-**Programming:** Python, R, SQL · **Data and ML:** pandas, NumPy, scikit-learn, Jupyter · **Bioinformatics:** LC–MS/MS proteomics, RNA-seq, GROMACS · **Workflows:** Nextflow, Git, Linux, pytest
-
-I am interested in roles involving bioinformatics, scientific software development and data analysis. Based in Kraków, Poland; open to relocation.
-
-**[CellScope ML technical overview](projects/cellscope-ml.md)** · **[PRM research summary](projects/prm-proteomics.md)**
+[PRM research summary](projects/prm-proteomics.md) · [CellScope ML technical overview](projects/cellscope-ml.md)
